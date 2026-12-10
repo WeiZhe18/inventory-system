@@ -1,0 +1,10 @@
+inventory
+inventory.exe
+checker
+checker.exe
+*.o
+tempCodeRunnerFile.exe
+checker.c
+tests/
+runs/
+.vscode/
